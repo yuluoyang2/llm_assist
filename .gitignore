@@ -1,0 +1,22 @@
+# Auto-generated symbol / AST / ops caches (~94 MB)
+.cache/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Compiled fuzz binaries & build artifacts
+*.o
+*.a
+*.so
+*.bin
+fuzz_bin
+
+# Logs & temporary files
+*.log
+*.tmp
+*.swp
+*~
+.DS_Store
